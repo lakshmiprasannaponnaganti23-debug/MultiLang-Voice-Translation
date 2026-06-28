@@ -1,0 +1,6 @@
+kivy
+speechrecognition
+deep-translator
+gtts
+playsound==1.2.2
+pyaudio
