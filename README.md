@@ -43,7 +43,6 @@ A Python-based live voice translation application that simulates a phone call be
 
 ## Author
 Lakshmi Prasanna Ponnaganti  
-Personal Project  
 
 ## License
 This project is developed for learning and personal use.
